@@ -29,10 +29,10 @@ NUM_CELLS = 200
 
 CONTACTS_PER_FRAME = 0.0243
 INFECTIOUS_FRAMES = 400
-R0 = {"original_covid": 2.79, "omicron": 8.2}    # Liu et al. (2020); Liu and Rocklov (2022)
+R0 = {"original_covid": 2.79, "omicron": 8.2} # Liu et al. (2020); Liu and Rocklov (2022)
 
 TRIALS = 50
-EFFECTIVENESS = {"original_covid": [100, 86], "omicron": [100, 44]}   # % (Plans-Rubio 2022)
+EFFECTIVENESS = {"original_covid": [100, 86], "omicron": [100, 44]} # % (Plans-Rubio 2022)
 
 
 class Vector:
